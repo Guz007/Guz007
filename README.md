@@ -13,6 +13,8 @@ data systems.
 | Project | What it is |
 |---|---|
 | [claude-code-os-plugin](https://github.com/Guz007/claude-code-os-plugin) | Context-engineering discipline for Claude Code, packaged as an installable plugin. 6 model-invoked skills + 3 commands: memory hygiene, CLAUDE.md bootstrap, adversarial review, token discipline. |
+| [claude-win-doctor](https://github.com/Guz007/claude-win-doctor) | Preflight diagnostics for Claude Code on Windows. Twelve checks for the failures whose error messages name the wrong cause — CRLF shebangs, MSYS path rewriting, symlink `EPERM`, UTF-16 config files. Zero deps. |
+| [bomsweep](https://github.com/Guz007/bomsweep) | Finds and fixes UTF-16 and BOM-prefixed text files that PowerShell silently creates. Detects BOM-less UTF-16 by NUL distribution. Zero deps, works as a CI gate. |
 | [ronin-monorepo](https://github.com/Guz007/ronin-monorepo) | TypeScript monorepo — marketing site plus a precision nutrition calculator. |
 | [matchpack](https://github.com/Guz007/matchpack) | Multi-tiered packing layout system in TypeScript. |
 
